@@ -1,0 +1,43 @@
+
+[
+    {
+        "name": "Tony Stark",
+        "affiliation": "Avengers"
+    },
+    {
+        "name": "Steve Rogers",
+        "affiliation": "Avengers"
+    },
+    {
+        "name": "Loki",
+        "affiliation": "Asgard"
+    },
+    {
+        "name": "Thor",
+        "affiliation": "Asgard"
+    },
+    {
+        "name": "Thanos",
+        "affiliation": "Black Order"
+    },
+    {
+        "name": "Peter Parker",
+        "affiliation": "Avengers"
+    },
+    {
+        "name": "Natasha Romanoff",
+        "affiliation": "Avengers"
+    },
+    {
+        "name": "Wanda Maximoff",
+        "affiliation": "Avengers"
+    },
+    {
+        "name": "Doctor Doom",
+        "affiliation": "Latveria"
+    },
+    {
+        "name": "Nick Fury",
+        "affiliation": "S.H.I.E.L.D."
+    }
+]

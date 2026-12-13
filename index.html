@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №7</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Генератор жартів</h1>
+
+        <p>Натисни кнопку, щоб отримати випадковий жарт!</p>
+
+        <div id="joke">
+            Тут з'явиться жарт.
+        </div>
+
+        <button onclick="loadJoke()">Наступний жарт</button>
+    </div>
+
+    <script>
+        function loadJoke() {
+            var xhttp = new XMLHttpRequest();
+
+            xhttp.onreadystatechange = function() {
+                if (this.readyState == 4 && this.status == 200) {
+
+                    var jokes = this.responseText.split(/\r?\n/);
+
+                    jokes = jokes.filter(joke => joke.trim() !== "");
+
+                    var randomIndex = Math.floor(Math.random() * jokes.length);
+
+                    document.getElementById("joke").innerHTML =
+                        jokes[randomIndex];
+                }
+            };
+
+            xhttp.open("GET", "jokes.txt", true);
+            xhttp.send();
+        }
+    </script>
+
+</body>
+</html>
